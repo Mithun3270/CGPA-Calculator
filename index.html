@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>🎓 CGPA Calculator</h1>
+  <p class="subtitle">Simple • Interactive • Responsive</p>
+
+  <div id="subjects">
+    <div class="row">
+      <select class="grade" onchange="updateGradePoint(this)">
+        <option value="">Grade</option>
+        <option value="10">O</option>
+        <option value="9">A+</option>
+        <option value="8">A</option>
+        <option value="7">B+</option>
+        <option value="6">B</option>
+        <option value="5">C</option>
+        <option value="0">U</option>
+      </select>
+
+      <input type="number" class="point" placeholder="Points" readonly>
+      <input type="number" class="credit" placeholder="Credits">
+    </div>
+  </div>
+
+  <button class="add" onclick="addSubject()">＋ Add Subject</button>
+  <button class="calc" onclick="calculateCGPA()">Calculate CGPA</button>
+
+  <div id="result" class="card"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
